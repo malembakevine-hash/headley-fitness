@@ -1,0 +1,8 @@
+{
+  "name": "Headley - Coach Fitness IA",
+  "description": "Une plateforme de fitness adaptative qui utilise l'IA Gemini pour concevoir des entraînements personnalisés, analyser votre exécution via images et vidéos, et fournir des conseils de coaching en temps réel.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
